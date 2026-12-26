@@ -2,9 +2,9 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [FriendsOfShopware/shopware-sentry-bundle](https://github.com/FriendsOfShopware/shopware-sentry-bundle) -  (4 days ago)
-- [FriendsOfShopware/FroshPlatformShareBasket](https://github.com/FriendsOfShopware/FroshPlatformShareBasket) - This plugin allows your customers to save the current basket and share it via link. (4 days ago)
-- [stefanpoensgen/stream-director](https://github.com/stefanpoensgen/stream-director) -  (1 week ago)
+- [stefanpoensgen/stream-director](https://github.com/stefanpoensgen/stream-director) -  (1 day ago)
+- [FriendsOfShopware/shopware-sentry-bundle](https://github.com/FriendsOfShopware/shopware-sentry-bundle) -  (5 days ago)
+- [FriendsOfShopware/FroshPlatformShareBasket](https://github.com/FriendsOfShopware/FroshPlatformShareBasket) - This plugin allows your customers to save the current basket and share it via link. (5 days ago)
 - [tinect/TinectRedirects](https://github.com/tinect/TinectRedirects) - 301/302 redirect management plugin for Shopware 6 💙 Just if it would fail into NOT_FOUND (3 weeks ago)
 - [FriendsOfShopware/FroshMjml](https://github.com/FriendsOfShopware/FroshMjml) - MJML Email Templates for Shopware 6 – WYSIWYG editor with drag-and-drop, reusable components, and automatic MJML-to-HTML compilation (2 months ago)
 - [FriendsOfShopware/FroshTools](https://github.com/FriendsOfShopware/FroshTools) - A collection of useful tools for Shopware 6 (2 months ago)
@@ -24,9 +24,9 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [FriendsOfShopware/shopware-sentry-bundle](https://github.com/FriendsOfShopware/shopware-sentry-bundle) ([1.0.0](https://github.com/FriendsOfShopware/shopware-sentry-bundle/releases/tag/1.0.0), 2 days ago) - 
-- [FriendsOfShopware/FroshPlatformShareBasket](https://github.com/FriendsOfShopware/FroshPlatformShareBasket) ([2.1.4](https://github.com/FriendsOfShopware/FroshPlatformShareBasket/releases/tag/2.1.4), 4 days ago) - This plugin allows your customers to save the current basket and share it via link.
-- [stefanpoensgen/stream-director](https://github.com/stefanpoensgen/stream-director) ([v0.11.0](https://github.com/stefanpoensgen/stream-director/releases/tag/v0.11.0), 1 week ago) - 
+- [stefanpoensgen/stream-director](https://github.com/stefanpoensgen/stream-director) ([v0.13.0](https://github.com/stefanpoensgen/stream-director/releases/tag/v0.13.0), 1 day ago) - 
+- [FriendsOfShopware/shopware-sentry-bundle](https://github.com/FriendsOfShopware/shopware-sentry-bundle) ([1.0.0](https://github.com/FriendsOfShopware/shopware-sentry-bundle/releases/tag/1.0.0), 3 days ago) - 
+- [FriendsOfShopware/FroshPlatformShareBasket](https://github.com/FriendsOfShopware/FroshPlatformShareBasket) ([2.1.4](https://github.com/FriendsOfShopware/FroshPlatformShareBasket/releases/tag/2.1.4), 5 days ago) - This plugin allows your customers to save the current basket and share it via link.
 - [FriendsOfShopware/FroshTools](https://github.com/FriendsOfShopware/FroshTools) ([3.18.0](https://github.com/FriendsOfShopware/FroshTools/releases/tag/3.18.0), 1 week ago) - A collection of useful tools for Shopware 6
 - [tinect/TinectRedirects](https://github.com/tinect/TinectRedirects) ([3.6.0](https://github.com/tinect/TinectRedirects/releases/tag/3.6.0), 2 weeks ago) - 301/302 redirect management plugin for Shopware 6 💙 Just if it would fail into NOT_FOUND
 - [FriendsOfShopware/FroshMjml](https://github.com/FriendsOfShopware/FroshMjml) ([1.1.1](https://github.com/FriendsOfShopware/FroshMjml/releases/tag/1.1.1), 2 months ago) - MJML Email Templates for Shopware 6 – WYSIWYG editor with drag-and-drop, reusable components, and automatic MJML-to-HTML compilation
